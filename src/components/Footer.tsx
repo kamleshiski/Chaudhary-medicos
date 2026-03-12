@@ -26,6 +26,7 @@ const Footer = () => (
               { to: "/order", label: "Order Medicines" },
               { to: "/#about", label: "About Us" },
               { to: "/#contact", label: "Contact" },
+              { to: "/admin", label: "Admin" },
             ].map((link) => (
               <li key={link.to}>
                 <Link to={link.to} className="text-sm text-muted-foreground hover:text-primary transition-colors">
