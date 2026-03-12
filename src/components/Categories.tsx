@@ -41,14 +41,15 @@ const Categories = () => {
             >
               <Link
                 to={`/order?category=${cat.id}`}
-                className="flex items-center gap-4 rounded-xl bg-background p-5 shadow-card transition-shadow duration-200 hover:shadow-card-hover"
+                className="group flex items-center gap-4 rounded-2xl bg-card p-5 shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-1 relative overflow-hidden border border-transparent hover:border-border"
               >
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform duration-300">
                   {iconMap[cat.icon]}
                 </div>
-                <div>
-                  <p className="font-display font-bold text-foreground">{cat.name}</p>
-                  <p className="text-sm text-muted-foreground">{cat.count} items</p>
+                <div className="relative z-10">
+                  <p className="font-display font-semibold text-foreground group-hover:text-primary transition-colors">{cat.name}</p>
+                  <p className="text-sm text-muted-foreground mt-0.5">{cat.count} items</p>
                 </div>
               </Link>
             </motion.div>

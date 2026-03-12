@@ -1,4 +1,4 @@
-@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -15,16 +15,19 @@
     --popover: 0 0% 100%;
     --popover-foreground: 224 10% 10%;
 
+    /* Primary: #2563EB Medical Blue -> HSL 221 83% 53% */
     --primary: 221 83% 53%;
     --primary-foreground: 210 20% 98%;
 
-    --secondary: 145 63% 42%;
+    /* Secondary: #16A34A Healthcare Green -> HSL 142 76% 36% */
+    --secondary: 142 76% 36%;
     --secondary-foreground: 210 20% 98%;
 
     --muted: 215 25% 90%;
     --muted-foreground: 215 10% 45%;
 
-    --accent: 215 28% 93%;
+    /* Accent: #E5E7EB -> HSL 220 14% 91% */
+    --accent: 220 14% 91%;
     --accent-foreground: 224 10% 10%;
 
     --destructive: 0 84% 60%;
@@ -60,11 +63,11 @@
     --popover-foreground: 210 20% 98%;
     --primary: 221 83% 53%;
     --primary-foreground: 210 20% 98%;
-    --secondary: 145 63% 42%;
+    --secondary: 142 76% 36%;
     --secondary-foreground: 210 20% 98%;
     --muted: 215 15% 20%;
     --muted-foreground: 215 10% 60%;
-    --accent: 215 15% 18%;
+    --accent: 220 14% 18%;
     --accent-foreground: 210 20% 98%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;

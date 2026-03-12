@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["'Satoshi'", "sans-serif"],
-        body: ["'Satoshi'", "sans-serif"],
+        display: ["'Poppins'", "sans-serif"],
+        body: ["'Inter'", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",

@@ -27,14 +27,15 @@ const QuickSearch = () => {
           <p className="mt-4 text-muted-foreground leading-relaxed">
             Search our catalog to check availability and add medicines to your order.
           </p>
-          <div className="relative mt-8">
-            <Search className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
+          <div className="relative mt-10 max-w-xl mx-auto group">
+            <div className="absolute -inset-0.5 bg-gradient-to-r from-primary/30 to-secondary/30 rounded-2xl blur opacity-30 group-focus-within:opacity-100 transition duration-500"></div>
+            <Search className="absolute left-5 top-1/2 h-6 w-6 -translate-y-1/2 text-muted-foreground group-focus-within:text-primary transition-colors z-10" />
             <input
               type="text"
-              placeholder="Search medicines, e.g. Paracetamol, Cough Syrup..."
+              placeholder="Search medicines, e.g. Paracetamol..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              className="h-12 w-full rounded-xl border border-input bg-card pl-12 pr-4 text-foreground shadow-card placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2"
+              className="relative h-16 w-full rounded-2xl border border-input/50 bg-card/80 backdrop-blur-sm pl-14 pr-6 text-lg text-foreground shadow-sm placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 transition-all"
             />
           </div>
         </motion.div>

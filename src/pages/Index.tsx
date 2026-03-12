@@ -9,12 +9,13 @@ import Reviews from "@/components/Reviews";
 import OrderCTA from "@/components/OrderCTA";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import MobileBottomBar from "@/components/MobileBottomBar";
 
 const Index = () => {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="pb-16 md:pb-0">
         <Hero />
         <QuickSearch />
         <Categories />
@@ -26,6 +27,7 @@ const Index = () => {
         <Contact />
       </main>
       <Footer />
+      <MobileBottomBar />
     </>
   );
 };
